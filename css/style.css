@@ -1,0 +1,13 @@
+.fullblack{
+    font-weight: 900;
+}
+.cur{
+    font-style: italic;
+}
+.font{
+    font-family: Arial, Helvetica, sans-serif;
+}
+.bg{
+    background: rgb(172, 131, 95) url(../img/photo_2025-09-22_22-26-04.jpg);
+    color: rgb(0, 0, 0);
+}
